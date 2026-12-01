@@ -23,7 +23,6 @@
 
 **Languages & Scripting**
 
-![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat&logo=coffeescript&logoColor=white)
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Visual Basic](https://img.shields.io/badge/-Visual%20Basic-5C2D91?style=flat&logo=visualstudio&logoColor=white)
 ![Bash](https://img.shields.io/badge/-Bash-4EAA25?style=flat&logo=gnu-bash&logoColor=white)
@@ -104,7 +103,6 @@
 
 **Languages & Scripting**
 
-![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat&logo=coffeescript&logoColor=white)
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Visual Basic](https://img.shields.io/badge/-Visual%20Basic-5C2D91?style=flat&logo=visualstudio&logoColor=white)
 ![Bash](https://img.shields.io/badge/-Bash-4EAA25?style=flat&logo=gnu-bash&logoColor=white)
